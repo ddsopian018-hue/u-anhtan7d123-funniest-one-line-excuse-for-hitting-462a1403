@@ -1,9 +1,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-/* One-armed shirt-button negotiation: the excuse, spoken to the alarm. */
+/* Guilt-tripping the alarm after 1,093 snoozes: the excuse, spoken to the alarm.
+   Changed hinge for v2: a counted history and a guilt trip, not a numb arm. */
 const line =
-  "Five more minutes, please — my left arm is still asleep under the pillow, and I won't start the day one-armed, negotiating with a shirt button.";
+  "Five more minutes, please — I've hit snooze on you 1,093 times, and you've never once asked how I slept.";
 
 if (line.includes("\n") || line.length < 1 || line.length > 200) {
   throw new Error(`invalid entry line: ${line.length} chars`);
